@@ -1,0 +1,6 @@
+{
+  "name": "ريد تايل صودا — تشيري فلوت",
+  "description": "قصة تفاعلية لتحضير مشروب تشيري فلوت ومتجر ريد تايل صودا للمشروبات الفوّارة الحرفية بالأسعار المصرية مع خيارات دفع محلية متنوعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
